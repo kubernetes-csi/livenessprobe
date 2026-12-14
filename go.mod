@@ -1,4 +1,4 @@
-module github.com/kubernetes-csi/livenessprobe
+module github.com/kubernetes-csi/livenessprobe/v2
 
 go 1.26.0
 
